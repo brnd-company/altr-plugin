@@ -1,0 +1,33 @@
+{
+  "name": "altr",
+  "version": "0.2.1",
+  "description": "ALTR 작품을 AI 와 함께 만들고, 그림체를 골라 그림을 넣고, ALTR Play 에 올리고, 숫자를 보고, 작품을 즐깁니다.",
+  "author": {
+    "name": "ALTR",
+    "url": "https://open.altr.bio"
+  },
+  "homepage": "https://open.altr.bio",
+  "license": "Apache-2.0",
+  "keywords": ["altr", "character-chat", "story", "webnovel", "mcp"],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "ALTR Studio",
+    "shortDescription": "ALTR 작품을 만들고 올립니다",
+    "longDescription": "캐릭터챗과 스토리를 대화로 만들고 고칩니다. 그림체를 골라 그림을 그려 넣고, ALTR Play 에 비공개로 올리고, 내 작품의 구매와 리뷰를 봅니다.",
+    "developerName": "ALTR",
+    "category": "Productivity",
+    "capabilities": ["Interactive", "Write"],
+    "websiteURL": "https://open.altr.bio",
+    "privacyPolicyURL": "https://open.altr.bio/privacy",
+    "termsOfServiceURL": "https://open.altr.bio/terms",
+    "defaultPrompt": [
+      "ALTR 캐릭터를 하나 같이 만들어줘",
+      "내 ALTR 작품 목록을 보여줘",
+      "이 그림을 내 작품 표지로 넣어줘"
+    ],
+    "brandColor": "#1A6CF0",
+    "composerIcon": "./assets/logo.svg",
+    "logo": "./assets/logo.svg"
+  }
+}
