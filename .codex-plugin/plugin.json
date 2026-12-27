@@ -1,6 +1,6 @@
 {
   "name": "altr",
-  "version": "0.2.1",
+  "version": "0.3.0",
   "description": "ALTR 작품을 AI 와 함께 만들고, 그림체를 골라 그림을 넣고, ALTR Play 에 올리고, 숫자를 보고, 작품을 즐깁니다.",
   "author": {
     "name": "ALTR",
@@ -23,7 +23,7 @@
     "termsOfServiceURL": "https://open.altr.bio/terms",
     "defaultPrompt": [
       "ALTR 캐릭터를 하나 같이 만들어줘",
-      "내 ALTR 작품 목록을 보여줘",
+      "이 유튜브 링크로 스토리챗과 캐릭터를 만들어줘",
       "이 그림을 내 작품 표지로 넣어줘"
     ],
     "brandColor": "#1A6CF0",
