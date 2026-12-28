@@ -1,33 +1,47 @@
 {
   "name": "altr",
-  "version": "0.4.0",
-  "description": "ALTR 작품을 AI 와 함께 만들고, 그림체를 골라 그림을 넣고, ALTR Play 에 올리고, 숫자를 보고, 작품을 즐깁니다.",
+  "version": "0.5.0",
+  "description": "Make character chats and stories with your AI: write them, choose an art style, add pictures, and publish them to ALTR Play when you are ready.",
   "author": {
     "name": "ALTR",
+    "email": "support@brnd.bio",
     "url": "https://open.altr.bio"
   },
-  "homepage": "https://open.altr.bio",
+  "homepage": "https://open.altr.bio/en/mcp",
+  "repository": "https://github.com/brnd-corp/altr-plugin",
   "license": "Apache-2.0",
-  "keywords": ["altr", "character-chat", "story", "webnovel", "mcp"],
+  "keywords": [
+    "altr",
+    "character-chat",
+    "story",
+    "webnovel",
+    "writing",
+    "illustration"
+  ],
   "skills": "./skills/",
   "mcpServers": "./.mcp.json",
   "interface": {
     "displayName": "ALTR Studio",
-    "shortDescription": "ALTR 작품을 만들고 올립니다",
-    "longDescription": "캐릭터챗과 스토리를 대화로 만들고 고칩니다. 그림체를 골라 그림을 그려 넣고, ALTR Play 에 비공개로 올리고, 내 작품의 구매와 리뷰를 봅니다.",
-    "developerName": "ALTR",
+    "shortDescription": "Make and publish story chats",
+    "longDescription": "ALTR Studio turns a conversation into a finished character chat or story. Describe an idea, paste a draft or share a link, and your assistant writes the characters, episodes, scenes and world notes into your ALTR account. Choose an art style, let your assistant draw with its own image tool or bring your own pictures, and place them as the cover, portraits and scene art. Check what is still missing, then open a confirmation page in your browser to choose who can see the work and publish it to ALTR Play.\n\nYou can also see how your works are doing, and open works on ALTR Play to read or chat.\n\nFor writers, web novelists and anyone who wants to make a character to talk to. You need an ALTR account, and you can make one while connecting. Nothing is published from the chat itself: you always press the button in your browser. Works published this way are free to open. Adult works are not available through this connection.",
+    "developerName": "BRND Creative Inc.",
     "category": "Productivity",
-    "capabilities": ["Interactive", "Write"],
-    "websiteURL": "https://open.altr.bio",
-    "privacyPolicyURL": "https://open.altr.bio/privacy",
-    "termsOfServiceURL": "https://open.altr.bio/terms",
+    "capabilities": [
+      "Create characters and stories",
+      "Add art to a work",
+      "Publish to ALTR Play"
+    ],
+    "websiteURL": "https://open.altr.bio/en",
+    "supportURL": "https://open.altr.bio/en/support",
+    "privacyPolicyURL": "https://open.altr.bio/en/privacy",
+    "termsOfServiceURL": "https://open.altr.bio/en/terms",
     "defaultPrompt": [
-      "ALTR 캐릭터를 하나 같이 만들어줘",
-      "이 유튜브 링크로 스토리챗과 캐릭터를 만들어줘",
-      "이 그림을 내 작품 표지로 넣어줘"
+      "Make a new ALTR character with me. Start by asking what I want.",
+      "Here is a story idea. Write it as an ALTR story with three episodes.",
+      "Check my latest ALTR work and get it ready to publish."
     ],
     "brandColor": "#1A6CF0",
-    "composerIcon": "./assets/logo.svg",
-    "logo": "./assets/logo.svg"
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/icon.png"
   }
 }

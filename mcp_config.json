@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "altr": {
+      "url": "https://api.open.altr.bio/mcp"
+    }
+  }
+}

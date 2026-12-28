@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "altr": {
+      "type": "streamable-http",
+      "url": "https://api.open.altr.bio/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://api.open.altr.bio/oauth/authorize",
+            "tokenUrl": "https://api.open.altr.bio/oauth/token",
+            "registrationUrl": "https://api.open.altr.bio/oauth/register",
+            "client": {
+              "mode": "dcr"
+            }
+          }
+        }
+      }
+    }
+  }
+}

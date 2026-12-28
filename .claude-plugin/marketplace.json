@@ -4,13 +4,13 @@
     "name": "ALTR",
     "url": "https://open.altr.bio"
   },
-  "description": "ALTR 작품을 만들고 올리는 플러그인",
+  "description": "Plugins for making works on ALTR",
   "plugins": [
     {
       "name": "altr",
       "source": "./",
       "displayName": "ALTR Studio",
-      "description": "ALTR 작품을 AI 와 함께 만들고, 그림을 넣고, ALTR Play 에 올립니다."
+      "description": "Make character chats and stories with your AI: write them, choose an art style, add pictures, and publish them to ALTR Play when you are ready."
     }
   ]
 }

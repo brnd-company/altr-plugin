@@ -1,0 +1,28 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "altr",
+  "displayName": "ALTR Studio",
+  "version": "0.5.0",
+  "description": "Make character chats and stories with your AI: write them, choose an art style, add pictures, and publish them to ALTR Play when you are ready.",
+  "logo": "assets/icon.png",
+  "suggestedPrompts": [
+    "Make a new ALTR character with me. Start by asking what I want.",
+    "Here is a story idea. Write it as an ALTR story with three episodes.",
+    "Check my latest ALTR work and get it ready to publish."
+  ],
+  "author": {
+    "name": "BRND Creative Inc.",
+    "url": "https://open.altr.bio"
+  },
+  "homepage": "https://open.altr.bio/en/mcp",
+  "repository": "https://github.com/brnd-corp/altr-plugin",
+  "license": "Apache-2.0",
+  "keywords": [
+    "altr",
+    "character-chat",
+    "story",
+    "webnovel",
+    "writing",
+    "illustration"
+  ]
+}

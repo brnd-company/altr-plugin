@@ -1,11 +1,10 @@
-# ALTR Studio 플러그인
+# ALTR Studio
 
-Claude 와 Codex 안에서 ALTR 작품을 만들고, 그림을 넣고, ALTR Play 에 올리고, 숫자를 보고, 작품을 즐깁니다.
-폴더 하나가 Claude 플러그인이면서 Codex 플러그인입니다. 기능은 원격 MCP 서버(`https://api.open.altr.bio/mcp`)에 있고, 플러그인은 그 주소와 쓰는 법(스킬 두 개)만 담습니다.
+Make character chats and stories with the AI you already use, add art, and publish them to ALTR Play.
 
-글과 그림은 사용자의 AI 가 만듭니다. ALTR 은 작품 저장, 그림체와 프롬프트, 올릴 자리를 줍니다.
+This folder is one plugin for several apps. The work is done by a remote MCP server (`https://api.open.altr.bio/mcp`). The plugin holds its address and two skills. Your AI writes the text and makes the pictures. ALTR keeps your works, the art styles and the place to publish.
 
-## 설치
+## Install
 
 Claude Code
 
@@ -23,21 +22,39 @@ codex plugin add altr@altr
 codex mcp login altr
 ```
 
-claude.ai 와 ChatGPT 는 플러그인 없이 커넥터로 주소를 넣습니다. 앱별 방법은 https://open.altr.bio/connect/guide.md 에 있습니다.
+Antigravity
 
-## 스킬
+```sh
+git clone https://github.com/brnd-corp/altr-plugin
+agy plugin install ./altr-plugin
+```
 
-| 스킬 | 언제 |
+Gemini CLI
+
+```sh
+gemini extensions install https://github.com/brnd-corp/altr-plugin
+```
+
+In Claude, ChatGPT and other apps that take a remote MCP server, add `https://api.open.altr.bio/mcp` as a connector. Steps for each app: https://open.altr.bio/en/mcp
+
+## Skills
+
+| Skill | When |
 |---|---|
-| `create` | 작품 만들기·고치기, 그림체와 그림, ALTR Play 에 올리기, 내 작품 숫자 |
-| `play` | 작품 열기, 대화, 회차 읽기, 이어 하기 |
+| `create` | Make and edit works, choose an art style, add pictures, publish to ALTR Play, see your numbers |
+| `play` | Open a work, chat, read episodes, continue |
 
-부르는 이름은 `/altr:create`, `/altr:play` 입니다. "ALTR 캐릭터 만들어줘" 나 "(유튜브 링크) 이걸로 스토리챗과 캐릭터 만들어줘" 처럼 말해도 열립니다.
+Say "Make a character for ALTR", or paste a link and say "Turn this into a story chat". In Claude Code you can also call `/altr:create`.
 
-## 알아 둘 것
+## Good to know
 
-- 처음 쓸 때 브라우저에서 ALTR 에 로그인하고 켤 권한을 고릅니다. ALTR 계정이면 누구나 쓸 수 있습니다.
-- ALTR Play 에 올리는 마지막 확인은 브라우저에서 직접 누릅니다. 올라간 작품은 무료이고 본인만 봅니다. 공개와 판매는 ALTR Studio 에서 합니다.
-- 19세 작품은 이 연결에서 열리지 않습니다.
+- The first time, your browser opens. Sign in to ALTR, or make an account there, and choose what this app may do.
+- Nothing is published from the chat. You open a page in your browser, choose who can see the work (only you, or everyone) and press the button.
+- Works published this way are free to open. Prices are set in ALTR Studio.
+- Adult works are not available through this connection.
 
-문의: support@brnd.bio · 라이선스: Apache-2.0
+## 한국어
+
+쓰던 AI 와 함께 캐릭터챗과 스토리를 만들고, 그림을 넣고, ALTR Play 에 올립니다. "ALTR 캐릭터 만들어줘" 라고 말하거나, 링크를 붙이고 "이걸로 스토리챗 만들어줘" 라고 하면 됩니다. 올리기 전 마지막 확인은 브라우저에서 직접 누르고, 나만 볼지 모두에게 공개할지도 거기서 고릅니다. 앱별 연결 방법: https://open.altr.bio/mcp
+
+Contact: support@brnd.bio · License: Apache-2.0
