@@ -2,7 +2,7 @@
   "$schema": "https://claude.com/schemas/plugin.json",
   "name": "altr",
   "displayName": "ALTR Studio",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "description": "ALTR 작품을 AI 와 함께 만들고, 그림체를 골라 그림을 넣고, ALTR Play 에 올리고, 숫자를 보고, 작품을 즐깁니다.",
   "author": {
     "name": "ALTR",
