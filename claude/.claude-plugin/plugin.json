@@ -5,7 +5,7 @@
   "version": "0.5.1",
   "description": "Make character chats and stories with your AI: write them, choose an art style, add pictures, and publish them to ALTR Play when you are ready.",
   "author": {
-    "name": "ALTR",
+    "name": "BRND Creative Inc.",
     "email": "support@brnd.bio",
     "url": "https://open.altr.bio"
   },
@@ -20,5 +20,7 @@
     "webnovel",
     "writing",
     "illustration"
-  ]
+  ],
+  "supportUrl": "https://open.altr.bio/en/support",
+  "termsOfServiceUrl": "https://open.altr.bio/en/terms"
 }
