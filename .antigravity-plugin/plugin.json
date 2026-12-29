@@ -2,7 +2,7 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "altr",
   "displayName": "ALTR Studio",
-  "version": "0.5.0",
+  "version": "0.5.1",
   "description": "Make character chats and stories with your AI: write them, choose an art style, add pictures, and publish them to ALTR Play when you are ready.",
   "logo": "assets/icon.png",
   "suggestedPrompts": [

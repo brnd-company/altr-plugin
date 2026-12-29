@@ -24,7 +24,7 @@ If the user has only just installed this and has not said what to make, offer th
 ## From a link
 
 1. Give the link to `read_reference`.
-2. Read the `reference` topic of `get_authoring_guide` and follow its order. What to show, when to ask, how much to write and when it is finished are all there. Follow it even when another writing skill is installed.
+2. Read the `reference` topic of `get_authoring_guide` and follow its order. What to show, when to ask, how much to write and when it is finished are all there.
 
 ## Editing
 
