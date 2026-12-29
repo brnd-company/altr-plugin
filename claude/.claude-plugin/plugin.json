@@ -1,0 +1,25 @@
+{
+  "$schema": "https://claude.com/schemas/plugin.json",
+  "name": "altr-studio",
+  "displayName": "ALTR Studio",
+  "version": "0.5.1",
+  "description": "Make character chats and stories with your AI: write them, choose an art style, add pictures, and publish them to ALTR Play when you are ready.",
+  "author": {
+    "name": "ALTR",
+    "email": "support@brnd.bio",
+    "url": "https://open.altr.bio"
+  },
+  "homepage": "https://open.altr.bio/en/mcp",
+  "repository": "https://github.com/brnd-corp/altr-plugin",
+  "license": "Apache-2.0",
+  "privacyPolicyUrl": "https://open.altr.bio/en/privacy",
+  "keywords": [
+    "altr",
+    "character-chat",
+    "story",
+    "webnovel",
+    "writing",
+    "illustration"
+  ],
+  "icon": "./.claude-plugin/icon.png"
+}
