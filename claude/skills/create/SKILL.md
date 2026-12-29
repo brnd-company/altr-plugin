@@ -40,7 +40,7 @@ Read the `images` topic of `get_authoring_guide` and follow its order: choose a 
 Put a picture into the work in the first of these ways that you can use:
 
 1. `add_image` with a file from this conversation, or with the public https address your image tool returned.
-2. `request_upload`, then send the file from this computer: `curl --fail-with-body -sS -T ./cover.png "<upload_url>"`
+2. `request_upload`, then send the file from this computer: `curl --fail-with-body -sS -T "<file>" "<upload_url>"`
 3. `request_upload`, then give the user `page_url` so that they can choose the file in their browser.
 
 If the answer says the shape does not fit the slot, draw your own picture again. Leave a picture the user gave you as it is, and tell them which part may be cut off.

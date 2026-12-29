@@ -13,6 +13,19 @@ The plugin holds two skills and the address of one remote MCP server, `https://a
 
 Say "Make a character for ALTR", or paste a link and say "Turn this into a story chat".
 
+## What the tools can do in your account
+
+| Tools | What they do |
+|---|---|
+| `create_work`, `edit_work` | Create a work, and change or delete the text, characters, scenes and settings inside it. They cannot delete a whole work |
+| `add_image`, `request_upload` | Add or replace the pictures of a work, and make a private upload link that works for 30 minutes |
+| `save_art_style`, `delete_art_style` | Save or delete your own art styles |
+| `publish_work` | Prepare a work for publishing and give you a link to confirm. The work goes up only after you choose who can see it and press the button in your browser |
+| `export_work` | Make a private download link for a work, open for 30 minutes |
+| `save_progress` | Save your place in a story, over the last one |
+
+The other tools only read. No tool sends messages, makes payments or gives anyone access to your account.
+
 ## Sign in
 
 The first time, your browser opens. Sign in to ALTR with a code sent to your email, or make a free account there, and choose what Claude may do. You can end the connection at any time in the settings of Claude.

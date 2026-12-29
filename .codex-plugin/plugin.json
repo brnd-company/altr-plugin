@@ -1,6 +1,6 @@
 {
   "name": "altr",
-  "version": "0.5.1",
+  "version": "0.5.2",
   "description": "Make character chats and stories with your AI: write them, choose an art style, add pictures, and publish them to ALTR Play when you are ready.",
   "author": {
     "name": "ALTR",
@@ -23,7 +23,7 @@
   "interface": {
     "displayName": "ALTR Studio",
     "shortDescription": "Make and publish story chats",
-    "longDescription": "ALTR Studio turns a conversation into a finished character chat or story. Describe an idea, paste a draft or share a link, and your assistant writes the characters, episodes, scenes and world notes into your ALTR account. Choose an art style, let your assistant draw with its own image tool or bring your own pictures, and place them as the cover, portraits and scene art. Check what is still missing, then open a confirmation page in your browser to choose who can see the work and publish it to ALTR Play.\n\nYou can also see how your works are doing, and open works on ALTR Play to read or chat.\n\nFor writers, web novelists and anyone who wants to make a character to talk to. You need an ALTR account, and you can make one while connecting. Nothing is published from the chat itself: you always press the button in your browser. Works published this way are free to open. Adult works are not available through this connection.",
+    "longDescription": "ALTR Studio turns a conversation into a finished character chat or story. Describe an idea, paste a draft or share a link, and your assistant writes the characters, episodes, scenes and world notes into your ALTR account. Choose an art style, let your assistant draw with its own image tool or bring your own pictures, and place them as the cover, portraits and scene art. Check what is still missing, then open a confirmation page in your browser to choose who can see the work and publish it to ALTR Play.\n\nYou can also see how your works are doing, and open works on ALTR Play to read or chat.\n\nIn your ALTR account the tools can create works, change or delete the text and settings inside a work, add or replace its pictures, save or delete your own art styles, save your place in a story, and make private links for uploading and downloading files. They can prepare a work for publishing, but it goes up only after you choose who can see it and press the button in your browser. They cannot delete a whole work, send messages, make payments or give anyone access to your account.\n\nFor writers, web novelists and anyone who wants to make a character to talk to. You need an ALTR account, and you can make one while connecting. Nothing is published from the chat itself: you always press the button in your browser. Works published this way are free to open. Adult works are not available through this connection.",
     "developerName": "BRND Creative Inc.",
     "category": "Productivity",
     "capabilities": [
