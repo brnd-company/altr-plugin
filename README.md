@@ -55,9 +55,9 @@ Say "Make a character for ALTR", or paste a link and say "Turn this into a story
 | `save_art_style`, `delete_art_style` | Save or delete your own art styles |
 | `publish_work` | Prepare a work for publishing and give you a link to confirm. The work goes up only after you choose who can see it and press the button in your browser |
 | `export_work` | Make a private download link for a work, open for 30 minutes |
-| `save_progress` | Save your place in a story, over the last one |
+| `save_progress` | Save your place in a story over the last one. While you play, your AI does this every few turns |
 
-The other tools only read. No tool sends messages, makes payments or gives anyone access to your account.
+The other tools read works, guides, art styles, your numbers and the public links you give, and change nothing. No tool sends messages, makes payments or gives anyone access to your account.
 
 ## Good to know
 
