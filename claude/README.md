@@ -40,11 +40,6 @@ The first time, your browser opens. Sign in to ALTR with a code sent to your ema
 
 Privacy policy: https://open.altr.bio/en/privacy
 
-## What can run on your computer
-
-- To add a picture file from your computer, Claude may run one command that uploads the file you chose to ALTR. You can also choose the file yourself in your browser.
-- If you already have the `altr` command, Claude may use it to edit a work as files in a folder.
-
 ## Good to know
 
 - Nothing is published from the chat. You open a page in your browser, choose who can see the work (only you, or everyone) and press the button.
